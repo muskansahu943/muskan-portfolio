@@ -1,0 +1,15 @@
+{
+  "name": "muskan-sahu-portfolio",
+  "version": "1.0.0",
+  "description": "MERN Stack Portfolio for Muskan Sahu",
+  "main": "backend/server.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
